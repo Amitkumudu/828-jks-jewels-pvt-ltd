@@ -1,0 +1,465 @@
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.exe
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.xml
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.pdb
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.application
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.exe
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.pdb
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.xml
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\stdole.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+C:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.application
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.exe
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.xml
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.pdb
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.application
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.exe
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.pdb
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\invoice.xml
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\stdole.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.application
+E:\passion\Invoice\PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\passion\invoice\PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.exe
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.xml
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.pdb
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.application
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.exe
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.pdb
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\invoice.xml
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\stdole.dll
+E:\INVOICES\PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.application
+E:\INVOICES\PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+F:\161-PADMA\PADMA\invoice\obj\Release\invoice.exe
+F:\161-PADMA\PADMA\invoice\obj\Release\invoice.xml
+F:\161-PADMA\PADMA\invoice\obj\Release\invoice.pdb
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.exe
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.xml
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.pdb
+H:\161-PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+H:\161-PADMA\PADMA\invoice\bin\Release\invoice.application
+H:\161-PADMA\PADMA\invoice\bin\Release\invoice.exe
+H:\161-PADMA\PADMA\invoice\bin\Release\invoice.pdb
+H:\161-PADMA\PADMA\invoice\bin\Release\invoice.xml
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\stdole.dll
+H:\161-PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+H:\161-PADMA\PADMA\invoice\obj\Release\invoice.application
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.exe
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.xml
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.pdb
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\invoice.application
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\invoice.exe
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\invoice.pdb
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\invoice.xml
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\stdole.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+D:\passion\invoice\161-PADMA\PADMA\invoice\obj\Release\invoice.application
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.exe
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.xml
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.pdb
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\invoice.exe.manifest
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\invoice.application
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\invoice.exe
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\invoice.pdb
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\invoice.xml
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\FlashControlV71.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\stdole.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.Form1.resources
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.Resources.resources
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.exe.manifest
+E:\INVOICES\26-07-onwards\161-PADMA\PADMA\invoice\obj\Release\invoice.application
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.xml
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.pdb
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe.manifest
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\invoice.application
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\invoice.pdb
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\invoice.xml
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\FlashControlV71.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\stdole.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Form1.resources
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Resources.resources
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe.manifest
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.application
+E:\INVOICES\26-07-onwards\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\161-PADMA -new\161-PADMA -new\PADMA\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\old file till _20-12-24\26-11-24\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\22-01-25\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.application
+D:\Daily_invoice_changes\updated invoice_2024\804-JJJ Jewellers\804-JJJ Jewellers\804-JJJ Jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\828-jks jewels pvt ltd\invoice\obj\Release\invoice.application
